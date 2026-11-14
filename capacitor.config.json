@@ -1,0 +1,8 @@
+{
+  "appId": "com.desirailrush.game",
+  "appName": "Desi Rail Rush",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}

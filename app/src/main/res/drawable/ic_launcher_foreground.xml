@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.6"
+        android:scaleY="0.6"
+        android:translateX="21.6"
+        android:translateY="21.6">
+        <!-- Train Engine Icon -->
+        <path
+            android:fillColor="#000080"
+            android:pathData="M30,15 L78,15 C82,15 85,18 85,22 L85,75 C85,80 82,85 78,85 L30,85 C26,85 23,80 23,75 L23,22 C23,18 26,15 30,15 Z" />
+        <!-- Train Windows -->
+        <path
+            android:fillColor="#E0F7FA"
+            android:pathData="M32,25 L76,25 L76,45 L32,45 Z" />
+        <!-- Headlights -->
+        <path
+            android:fillColor="#FFEB3B"
+            android:pathData="M32,60 A6,6 0 1,0 44,60 A6,6 0 1,0 32,60" />
+        <path
+            android:fillColor="#FFEB3B"
+            android:pathData="M64,60 A6,6 0 1,0 76,60 A6,6 0 1,0 64,60" />
+        <!-- Grill -->
+        <path
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="2"
+            android:pathData="M46,75 L62,75 M48,80 L60,80" />
+    </group>
+</vector>
